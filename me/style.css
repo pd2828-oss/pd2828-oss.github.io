@@ -1,0 +1,108 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('custom-font.ttf') format('truetype');
+}
+
+html, body {
+  background-color: #a8e6cf !important;
+  font-family: 'MyCustomFont', Georgia, serif;
+  color: #1e293b;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'MyCustomFont', Arial, sans-serif;
+  color: #0f172a;
+}
+
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.6rem; }
+
+p {
+  font-family: 'MyCustomFont', Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+a:link {
+  color: #1b4d3e;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #4a2e80;
+}
+
+a:hover {
+  color: #0d2b22;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #dc2626;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.intro-card {
+  background-color: paleturquoise; 
+  box-shadow: none;                
+  border: none;                    
+  border-left: 4px solid #1b4d3e;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.logo-container {
+  width: 60px;
+  height: 60px;
+  display: inline-block;
+}
+
+.logo-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.site-logo {
+  width: 60px !important;
+  height: 60px !important;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+#path1 {
+  fill: #2a08df;
+  transition: fill 0.2s ease;
+}
+
+.logo-link:hover .site-logo {
+  transform: scale(1.08);
+}
+
+.logo-link:hover #path1 {
+  fill: #e74c3c !important; 
+}
+
+.logo-link:active .site-logo {
+  transform: scale(0.95);
+}
+
+.logo-link:active #path1 {
+  fill: #2980b9 !important; 
+}
+
+.featured-image {
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
